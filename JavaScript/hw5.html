@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Title</title>
+        <style>
+            .hw5{
+                color: red;
+                font-size: 100px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1> Today is a little cold. </h1>
+        <button onclick="f1()"> Click to change style of h1 tag </button>
+        <button onclick="f2()"> Get color of h1 tag </button>
+        <script>
+            function f1(){
+                let h1Node=document.getElementsByTagName("h1")[0];
+                h1Node.className="hw5";
+            }
+            function f2(){
+                let h1Node=document.getElementsByTagName("h1")[0];
+                let color=h1Node.style.color;
+                alert(color)
+            }
+        </script>
+    </body>
+</html>

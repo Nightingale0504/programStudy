@@ -7,34 +7,34 @@ bool flag=true;
 signed main(){
     printf("Welcome to use Hacknet Game Points (HGP) Calculater V1.4\n");
     printf("Written by BI3TKL with C++14(gcc 9)\n");
-    printf("Tips: HGP ÎªÒ»¸ö´ÖÂÔºâÁ¿Íæ Hacknet ÓÎÏ·³Ì¶ÈµÄÖ¸±ê, Âú·Ö 150 ·Ö\n");
-    printf("ÎÒÃÇÈÏÎª, µ±ÄãµÄ HGP>100 Ê±, Äã¶Ô Hacknet ÍæµÄºÜÉîÁË\n");
+    printf("Tips: HGP ä¸ºä¸€ä¸ªç²—ç•¥è¡¡é‡ç© Hacknet æ¸¸æˆç¨‹åº¦çš„æŒ‡æ ‡, æ»¡åˆ† 150 åˆ†\n");
+    printf("æˆ‘ä»¬è®¤ä¸º, å½“ä½ çš„ HGP>100 æ—¶, ä½ å¯¹ Hacknet ç©çš„å¾ˆæ·±äº†\n");
     printf("======================================================================\n");
     do{
-        printf("ÇëÊäÈëÄãµÄ Hacknet(»ù±¾) Í¨¹Ø³Ì¶È(0~100): ");
+        printf("è¯·è¾“å…¥ä½ çš„ Hacknet(åŸºæœ¬) é€šå…³ç¨‹åº¦(0~100): ");
         scanf("%lld",&a);
         if (a<0 || a>100){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else{
             flag=true;
         }
     }while (!flag);
     do{
-        printf("ÇëÊäÈëÄãµÄ Hacknet(DLC) Í¨¹Ø³Ì¶È(0~100): ");
+        printf("è¯·è¾“å…¥ä½ çš„ Hacknet(DLC) é€šå…³ç¨‹åº¦(0~100): ");
         scanf("%lld",&b);
         if (b<0 || b>100){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else{
             flag=true;
         }
     }while (!flag);
     do{
-        printf("ÇëÊäÈëÄãµÄ Hacknet Extension(¹úÍâ) ÓÎÍæÊıÁ¿(>=0): ");
+        printf("è¯·è¾“å…¥ä½ çš„ Hacknet Extension(å›½å¤–) æ¸¸ç©æ•°é‡(>=0): ");
         scanf("%lld",&c);
         if (c<0){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else if (c>15){
             c=15;
@@ -43,10 +43,10 @@ signed main(){
         }
     }while (!flag);
     do{
-        printf("ÇëÊäÈëÄãµÄ Hacknet Extension(¹úÄÚ) ÓÎÍæÊıÁ¿(>=0): ");
+        printf("è¯·è¾“å…¥ä½ çš„ Hacknet Extension(å›½å†…) æ¸¸ç©æ•°é‡(>=0): ");
         scanf("%lld",&d);
         if (d<0){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else if (d>10){
             d=10;
@@ -55,10 +55,10 @@ signed main(){
         }
     }while (!flag);
     do{
-        printf("ÇëÊäÈëÄãµÄ Hacknet Extension Í¨¹ØÊıÁ¿(>=0): ");
+        printf("è¯·è¾“å…¥ä½ çš„ Hacknet Extension é€šå…³æ•°é‡(>=0): ");
         scanf("%lld",&e);
         if (e<0){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else if (e>25){
             e=25;
@@ -67,10 +67,10 @@ signed main(){
         }
     }while (!flag);
     do{
-        printf("ÇëÊäÈëÄãµÄ Hacknet ÖÜÄ¿ÊıÁ¿(>=0): ");
+        printf("è¯·è¾“å…¥ä½ çš„ Hacknet å‘¨ç›®æ•°é‡(>=0): ");
         scanf("%lld",&f);
         if (f<0){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else if (f>30){
             f=30;
@@ -79,10 +79,10 @@ signed main(){
         }
     }while (!flag);
     do{
-        printf("ÇëÊäÈëÄãµÄ Hacknet Extension ÖÜÄ¿ÊıÁ¿(>=0): ");
+        printf("è¯·è¾“å…¥ä½ çš„ Hacknet Extension å‘¨ç›®æ•°é‡(>=0): ");
         scanf("%lld",&g);
         if (g<0){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else if (g>90){
             g=90;
@@ -91,70 +91,70 @@ signed main(){
         }
     }while (!flag);
     do{
-        printf("ÇëÊäÈëÄã¶Ô Hacknet ÓÎÏ·ÄÚ²¿ÃüÁîµÄÊìÏ¤³Ì¶È(1~10): ");
+        printf("è¯·è¾“å…¥ä½ å¯¹ Hacknet æ¸¸æˆå†…éƒ¨å‘½ä»¤çš„ç†Ÿæ‚‰ç¨‹åº¦(1~10): ");
         scanf("%lld",&h);
         if (h<1 || h>10){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else{
             flag=true;
         }
     }while (!flag);
     do{
-        printf("ÄãÊÇÍØÕ¹×÷ÕßÂğ(ÊÇ1·ñ0): ");
+        printf("ä½ æ˜¯æ‹“å±•ä½œè€…å—(æ˜¯1å¦0): ");
         scanf("%lld",&i);
         if (i!=0 && i!=1){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else{
             flag=true;
         }
     }while (!flag);
     do{
-        printf("ÄãÊÇ·­ÒëÕßÂğ(ÊÇ1·ñ0): ");
+        printf("ä½ æ˜¯ç¿»è¯‘è€…å—(æ˜¯1å¦0): ");
         scanf("%lld",&j);
         if (j!=0 && j!=1){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else{
             flag=true;
         }
     }while (!flag);
     do{
-        printf("ÄãÊÇ Mod ¿ª·¢ÕßÂğ(ÊÇ1·ñ0): ");
+        printf("ä½ æ˜¯ Mod å¼€å‘è€…å—(æ˜¯1å¦0): ");
         scanf("%lld",&k);
         if (k!=0 && k!=1){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else{
             flag=true;
         }
     }while (!flag);
     do{
-        printf("ÄãÊÇÂ¼ÖÆ¹¥ÂÔÕßÂğ(ÊÇ1·ñ0): ");
+        printf("ä½ æ˜¯å½•åˆ¶æ”»ç•¥è€…å—(æ˜¯1å¦0): ");
         scanf("%lld",&l);
         if (l!=0 && l!=1){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else{
             flag=true;
         }
     }while (!flag);
     do{
-        printf("ÄãÊÇÍØÕ¹²âÊÔÔ±Âğ(ÊÇ1·ñ0): ");
+        printf("ä½ æ˜¯æ‹“å±•æµ‹è¯•å‘˜å—(æ˜¯1å¦0): ");
         scanf("%lld",&m);
         if (m!=0 && m!=1){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else{
             flag=true;
         }
     }while (!flag);
     do{
-        printf("ÇëÊäÈëÄãµÄ Hacknet ÓÎÍæÄêÊı(1~10, ÏòÉÏÈ¡Õû): ");
+        printf("è¯·è¾“å…¥ä½ çš„ Hacknet æ¸¸ç©å¹´æ•°(1~10, å‘ä¸Šå–æ•´): ");
         scanf("%lld",&n);
         if (n<1 || n>10){
-            printf("ÊäÈë²»ºÏ·¨! \n");
+            printf("è¾“å…¥ä¸åˆæ³•! \n");
             flag=false;
         }else{
             flag=true;
@@ -162,7 +162,7 @@ signed main(){
     }while (!flag);
     printf("======================================================================\n");
     hgp=a*1.0*0.2+b*1.0*0.2+c*1.0/15*100*0.2+d*1.0/10*100*0.2+e*1.0/25*100*0.2+f*1.0/6+g*1.0/10+h*1.0+i*6*1.0+j*4*1.0+k*5*1.0+l*3*1.0+m*3*1.0+n*1.0/2;
-    printf("ÄãµÄ HGP Îª: %.1f/150\n",hgp);
+    printf("ä½ çš„ HGP ä¸º: %.1f/150\n",hgp);
     if (hgp>100){
         printf("Congratulation!!!\n");
         printf("You're a deeper Hacknet player than others!\n");

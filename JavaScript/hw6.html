@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Title</title>
+    </head>
+    <body>
+    <ul>
+        <li>
+            Apple
+        </li>
+        <li>
+            Watermelon
+        </li>
+        <li>
+            Grape
+        </li>
+        <li>
+            Mango
+        </li>
+        <li>
+            Banana
+        </li>
+    </ul>
+    <button onclick="f1()"> Click to change color per 2 line </button>
+    <button onclick="f2()"> Click to change color per 2 line by jQuery </button>
+    <script src="js/jquery-4.1.0.js"></script>
+    <script>
+        function f1(){
+            for (let i=0;i<5;i+=2){
+                let liNode=document.getElementsByTagName("li")[i];
+                liNode.style.color="yellow";
+            }
+        }
+        function f2(){
+            $("li:even").css("background-color","red");
+        }
+    </script>
+    </body>
+</html>

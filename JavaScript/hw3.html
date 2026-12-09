@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Title</title>
+    </head>
+    <body>
+        <h1 name="hw3" id="hw3h1"> Hello World </h1>
+        <button onclick="f1()"> Click to change content of h1 tag </button>
+        <script>
+            function f1(){
+                // let h1Node=document.getElementsByTagName("h1")[0];
+                // let h1Node=document.getElementsByName("hw3")[0];
+                let h1Node=document.getElementById("hw3h1");
+                h1Node.innerText=" Bravo! "
+            }
+        </script>
+    </body>
+</html>

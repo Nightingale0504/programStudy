@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Title</title>
+        <style>
+            .hw7css{
+                font-size: 100px;
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>
+            Hello jQuery!
+        </h1>
+        <br>
+        <h2>
+            Bye bye jQuery!
+        </h2>
+        <br>
+        <button onclick="f1()"> Click to change content of h1 tag </button>
+        <br>
+        <p id="specialPTag1">
+            jQuery script!
+        </p>
+        <br>
+        <p id="specialPTag2">
+            Script write by jQuery!
+        </p>
+        <br>
+        <button onclick="f2()"> Click to change style of p tag </button>
+        <br>
+        <br>
+        <div id="specialDivTag" style="width: 100px; height: 100px; background-color: red"></div>
+        <br>
+        <button onclick="f3()"> Click to show / hide div tag </button>
+        <br>
+        <h1 id="learn">
+            What do we learn tody?
+        </h1>
+        <br>
+        <p style="display: none">
+            jQuery: A popular script kit of JavaScript, it can improve development efficiency.
+        </p>
+        <br>
+        <button onclick="f4()"> Click to change color of h1 title, show content of p tag </button>
+        <br>
+        <ul>
+            <li>
+                Apple
+            </li>
+            <li>
+                Watermelon
+            </li>
+            <li>
+                Grape
+            </li>
+        </ul>
+        <br>
+        <button onclick="f5()"> Click to change background color of all li tags to blue </button>
+        <script src="js/jquery-4.1.0.js"></script>
+        <script>
+            // jQuery load event
+            $( function () {
+                alert("Hello jQuery by jQuery!");
+            } );
+
+            // JavaScript load event
+            window.onload=function () {
+                alert("Hello jQuery by JavaScript!");
+            };
+
+            // JavaScript can do what jQuery can do, but JavaScript is more complex than jQuery
+
+            // jQuery load event(s)
+            $( document ).ready( function () {
+                alert("Hello jQuery load event 1 !");
+            } );
+            $( document ).ready( function () {
+                alert("Hello jQuery load event 2 !");
+            } );
+
+            // JavaScript load event(s)
+            window.onload=function () {
+                alert("Hello JavaScript load event 2 !");
+            }
+
+            function f1() {
+                // Complete by jQuery->html
+                $("h1").html("jQuery is better than JavaScript!");
+
+                // Complete by JavaScript->innerHTML
+                document.getElementsByTagName("h1")[0].innerHTML="<i> jQuery is better than JavaScript! </i>";
+
+                // Complete by jQuery->text
+                $("h2").text("jQuery is more beautiful than JavaScript!");
+
+                // Complete by JavaScript->innerText
+                document.getElementsByTagName("h2")[0].innerText="jQuery is more beautiful than JavaScript!";
+            }
+
+            function f2() {
+                $("#specialPTag1").addClass("hw7css");
+                $("#specialPTag2").css({"font-size": "50px", "color": "purple"});
+            }
+
+            function f3() {
+                $("#specialDivTag").toggle();
+            }
+
+            function f4() {
+                $("#learn").css("color", "green").next().next().css("display", "block");
+            }
+
+            function f5() {
+                $("li").css("background-color", "blue");
+            }
+        </script>
+    </body>
+</html>

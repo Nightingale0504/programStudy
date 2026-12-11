@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Title</title>
+    </head>
+    <body>
+        <div id="div1">
+            <p>
+                Hello jQuery!
+            </p>
+            <br>
+            <span>
+                Hello World!
+            </span>
+        </div>
+        <br>
+        <button onclick="f1()"> Click to change content of p tag </button>
+        <br>
+        <button onclick="f2()"> Click to show / hide div tag </button>
+        <br>
+        <h1>
+            Hello jQuery!
+        </h1>
+        <br>
+        <button onclick="f3()"> Click to change content of h1 tag by JavaScript </button>
+        <br>
+        <button onclick="f4()"> Click to change content of h1 tag by jQuery </button>
+        <script src="js/jquery-4.1.0.js"></script>
+        <script>
+            function f1() {
+                $("p").html("<i> Hello jQuery! </i>");
+                $("span").text("Hello, world!");
+            }
+
+            function f2() {
+                $("div").toggle();
+            }
+
+            function f3() {
+                let h1Node=document.getElementsByTagName("h1")[0];
+                h1Node.innerText="Hello, World!";
+            }
+
+            function f4() {
+                $("h1").text("Hello, world!");
+            }
+        </script>
+    </body>
+</html>
